@@ -13,7 +13,7 @@ My name is Faolán, I am in my final semester of the Higher Diploma in Data Anal
 
 ## Quick Overview
 
-- You can click on [text](problems.ipynb) in this repository and GitHub will display it in static format.
+- You can click on [problems.ipynb](problems.ipynb) in this repository and GitHub will display it in static format.
 - This project analysis the well-known Iris dataset using various statistical methodologies and plotting graphs.
 - You can easily run this project by cloning the repository and creating your own codespace on GitHub
 
@@ -35,7 +35,7 @@ Note: Alternatively, you can also follow these steps below:
 
 ## Dependencies
 
-The notebook depends on several packages including numpy, matplotlib, pandas, scipy and seaborn. A full list of these packages and versions can be seen in the [text](requirements.txt) file in this repository
+The notebook depends on several packages including numpy, matplotlib, pandas, scipy and seaborn. A full list of these packages and versions can be seen in the [requirements.txt](requirements.txt) file in this repository
 
 ### Technologies used
 
