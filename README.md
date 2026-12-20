@@ -17,9 +17,28 @@ In order to run `problems.ipynb` you can follow these steps:
 2. Ensure you have [Python](https://www.python.org/) installed. An easy way to get Python is to use [Anaconda](https://www.anaconda.com/download).
 3. Use [VSCode](https://code.visualstudio.com/) or another software to run the code on your computer 
 
+Note: Alternatively, you can also follow these steps below:
+
+1. Go to the repository page in your browser (https://github.com/FaolanH/computer-infrastructure-assessment)
+2. At the top right of the page you will see an option to Sign in or Sign up. If you don't have one already, sign up for a free GitHub account.
+3. Click the green 'Code' button.
+4. Click the 'Codespaces' tab
+5. Click 'Create New Codespace' on main
+
+
 ## Dependencies
 
-The notebook depends on the [numpy]() package, the [matplotlib] package...
+The notebook depends on several packages including numpy, matplotlib, pandas, scipy and seaborn. A full list of these packages and versions can be seen in the requirements.txt file in this repository
+
+### Technologies used
+
+- Python
+- ipython (https://ipython.readthedocs.io/en/stable/)
+- Git
+- GitHub
+- Codespaces
+- Jupyter
+
 
 ## About the Notebook
 
@@ -51,6 +70,27 @@ To see the actual data in the iris dataset, please see the iris_data_folder for 
 ##### Virginica - #6C34CE
 ##### Signal - #D9CE41
 ##### Stem - #447B29
+
+------------------
+
+## Problems
+
+There were 4 problems to be solved in this assignment, broken down into three steps: 
+- Name the Problem, 
+- Describe the Problem,
+- Solve the Problem.
+
+#### - Problem 1: Exploring Petal Length
+    The Iris dataset contains measurements of 150 iris flowers belonging to three species: setosa, versicolor, and virginica. For each flower, the dataset records sepal length, sepal width, petal length, and petal width.
+
+#### - Problem 2: Correlation Between Petal Length and Petal Width
+    Investigate the relationship between petal_length and petal_width in the Iris dataset.
+
+#### Problem 3: Comparing Species Using t-Tests
+    Investigate whether the three iris species differ in their petal_length and petal_width.
+
+#### Problem 4: Comparing the Species Using ANOVA
+    The t-tests in Problem 3 require several separate comparisons between species. Instead, investigate differences in petal length and petal width using one-way analysis of variance (ANOVA).
 
 ## References:
 
