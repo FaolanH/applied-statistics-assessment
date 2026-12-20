@@ -3,11 +3,19 @@ This repository contains my submission for the Applied Statistics module in ATU,
 The project is written in a single Jupyter notebook, in Python.
 Everything needed to run the notebook is included in this repository.
 
+## About the Notebook
+
+The notebook focuses on analysing the Iris dataset using various statistical methodologies and plotting graphs.
+
+## About the Author
+
+My name is Faolán, I am in my final semester of the Higher Diploma in Data Analytics with ATU. 
+
 ## Quick Overview
 
 - You can click on [problems.ipynb] in this repository and GitHub will display it in static format.
-- This project analysis the well-known Iris dataset using various statisical methodologies and plotting graphs.
-- You can easily run this project by cloning the repository and creating your own codespace on Github
+- This project analysis the well-known Iris dataset using various statistical methodologies and plotting graphs.
+- You can easily run this project by cloning the repository and creating your own codespace on GitHub
 
 ## Running the Notebook
 
@@ -19,16 +27,15 @@ In order to run `problems.ipynb` you can follow these steps:
 
 Note: Alternatively, you can also follow these steps below:
 
-1. Go to the repository page in your browser (https://github.com/FaolanH/computer-infrastructure-assessment)
+1. Go to the repository page in your browser (https://github.com/FaolanH/applied-statistics-assessment)
 2. At the top right of the page you will see an option to Sign in or Sign up. If you don't have one already, sign up for a free GitHub account.
 3. Click the green 'Code' button.
 4. Click the 'Codespaces' tab
 5. Click 'Create New Codespace' on main
 
-
 ## Dependencies
 
-The notebook depends on several packages including numpy, matplotlib, pandas, scipy and seaborn. A full list of these packages and versions can be seen in the requirements.txt file in this repository
+The notebook depends on several packages including numpy, matplotlib, pandas, scipy and seaborn. A full list of these packages and versions can be seen in the [requirements.txt] file in this repository
 
 ### Technologies used
 
@@ -39,19 +46,9 @@ The notebook depends on several packages including numpy, matplotlib, pandas, sc
 - Codespaces
 - Jupyter
 
-
-## About the Notebook
-
-The notebook focuses on analysing the Iris dataset using various statisical methodologies and plotting graphs.
-
-## About the Author
-
-My name is Faolán, I am in my final semester of the Higher Diploma in Data Analytics with ATU. 
-
 ## About the Iris Dataset
 The Fisher's Iris dataset contains 150 rows and 4 columns of data, looking at 150 samples taken from three species of iris: setosa, versicolor and virginica. These samples are measured by four features: sepal width, sepal length, petal width and petal length. There is some interesting context on the background for this dataset and possible uses (Source: A) Iris Dataset Info)
 To see the actual data in the iris dataset, please see the iris_data_folder for more details (Source: B) Iris Dataset Literal
-# ------------------
 
 ## Problems
 
@@ -85,13 +82,11 @@ There were 4 problems to be solved in this assignment, broken down into three st
 
 <img width="1715" height="487" alt="Image" src="https://github.com/user-attachments/assets/9583fd57-f427-4113-9ce4-07df9aaf2344" />
 
-##### Setosa  - #929CF8 
+##### Setosa - #929CF8 
 ##### Versicolor - #8241B0
 ##### Virginica - #6C34CE
 ##### Signal - #D9CE41
 ##### Stem - #447B29
-
-# ------------------------
 
 ## References:
 
