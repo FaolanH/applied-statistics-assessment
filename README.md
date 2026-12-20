@@ -51,6 +51,26 @@ My name is Faolán, I am in my final semester of the Higher Diploma in Data Anal
 ## About the Iris Dataset
 The Fisher's Iris dataset contains 150 rows and 4 columns of data, looking at 150 samples taken from three species of iris: setosa, versicolor and virginica. These samples are measured by four features: sepal width, sepal length, petal width and petal length. There is some interesting context on the background for this dataset and possible uses (Source: A) Iris Dataset Info)
 To see the actual data in the iris dataset, please see the iris_data_folder for more details (Source: B) Iris Dataset Literal
+# ------------------
+
+## Problems
+
+There were 4 problems to be solved in this assignment, broken down into three steps: 
+- Name the Problem, 
+- Describe the Problem,
+- Solve the Problem.
+
+#### - Problem 1: Exploring Petal Length
+    The Iris dataset contains measurements of 150 iris flowers belonging to three species: setosa, versicolor, and virginica. For each flower, the dataset records sepal length, sepal width, petal length, and petal width.
+
+#### - Problem 2: Correlation Between Petal Length and Petal Width
+    Investigate the relationship between petal_length and petal_width in the Iris dataset.
+
+#### Problem 3: Comparing Species Using t-Tests
+    Investigate whether the three iris species differ in their petal_length and petal_width.
+
+#### Problem 4: Comparing the Species Using ANOVA
+    The t-tests in Problem 3 require several separate comparisons between species. Instead, investigate differences in petal length and petal width using one-way analysis of variance (ANOVA).
 
 ### Below is a diagram of the components of the Iris flower. When the data refers to "sepal", "petal", it can be hard to visualize what it is that I am discussing. The imagery shows the differences between the three species used in this dataset. 
 
@@ -71,26 +91,7 @@ To see the actual data in the iris dataset, please see the iris_data_folder for 
 ##### Signal - #D9CE41
 ##### Stem - #447B29
 
-------------------
-
-## Problems
-
-There were 4 problems to be solved in this assignment, broken down into three steps: 
-- Name the Problem, 
-- Describe the Problem,
-- Solve the Problem.
-
-#### - Problem 1: Exploring Petal Length
-    The Iris dataset contains measurements of 150 iris flowers belonging to three species: setosa, versicolor, and virginica. For each flower, the dataset records sepal length, sepal width, petal length, and petal width.
-
-#### - Problem 2: Correlation Between Petal Length and Petal Width
-    Investigate the relationship between petal_length and petal_width in the Iris dataset.
-
-#### Problem 3: Comparing Species Using t-Tests
-    Investigate whether the three iris species differ in their petal_length and petal_width.
-
-#### Problem 4: Comparing the Species Using ANOVA
-    The t-tests in Problem 3 require several separate comparisons between species. Instead, investigate differences in petal length and petal width using one-way analysis of variance (ANOVA).
+# ------------------------
 
 ## References:
 
